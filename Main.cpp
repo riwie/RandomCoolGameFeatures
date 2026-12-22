@@ -5,7 +5,6 @@
 
 #define WINDOW_HEIGHT 1000;
 #define WINDOW_WIDTH 1000;
-static bool isRunning;
 
 int main(int argc, char *argv[]) {
 
